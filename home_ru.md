@@ -1,3 +1,4 @@
+![Menu Wallpaper](https://github.com/milo-src/lyamde-works/blob/main/images/menu.png?raw=true)
 # Выберете проект или игру:
 ### Игры:
 [**Игра 1**](game1)
