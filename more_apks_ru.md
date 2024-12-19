@@ -30,8 +30,16 @@
 1. **Создание APK:**
 
    - В интерфейсе была экранная загрузка с логотипом игры.
-   - В нижнем левом углу находился чёрный прямоугольник с надписью "Loading...".
-   - В правом верхнем углу я добавлял ошибки, чтобы создать иллюзию неправильной установки.
+
+![l4d bg](https://github.com/milo-src/lyamde-works/blob/main/images/more-apks/l4d_background.png?raw=true)
+
+   - В нижнем правом углу находился чёрный прямоугольник с надписью "Loading...".
+
+![l4d bgl](https://github.com/milo-src/lyamde-works/blob/main/images/more-apks/l4d_background_loading.png?raw=true)
+
+   - В левом верхнем углу я добавлял ошибки, чтобы создать иллюзию неправильной установки.
+
+![l4d vpkerr](https://github.com/milo-src/lyamde-works/blob/main/images/more-apks/not_found_vpks_l4d.png?raw=true)
 
 2. **Распространение:**
 
@@ -59,13 +67,10 @@
 
 *На этом экране был логотип игры и надпись "Loading...".*
 
-*(Здесь можно вставить изображение экрана загрузки)*
-
 ### Ошибка установки
 
-*Пример сообщения "Cache not found".*
+*Пример сообщения "Vpks not found, Rety...".*
 
-*(Здесь можно вставить изображение экрана с ошибкой)*
 
 
 ## Заключение
