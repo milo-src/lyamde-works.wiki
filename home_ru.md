@@ -6,6 +6,8 @@
 
 ![Logo Rusting Earth](https://github.com/milo-src/lyamde-works/blob/main/images/icons/rusting_earth_ico_v2.png?raw=true)   [**Rusting Earth**](rusting_earth_ru)
 
+![Logo Rusting Earth](https://github.com/milo-src/lyamde-works/blob/main/images/icons/Levels%20Of%20The%20Heavens.png?raw=true)   **Levels Of The Heavens**
+
 ### Приложения:
 *Пока здесь ничего нету*
 
