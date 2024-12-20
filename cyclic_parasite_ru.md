@@ -3,7 +3,7 @@
 ![Wallpaper cyclic parasite](https://github.com/milo-src/lyamde-works/blob/main/images/cyclic_parasite_wallpaper.png?raw=true)
 
 **Название игры:** Cyclic Parasite  
-**Статус:** Не сделана
+**Статус:** *Не сделана*
 **Цена покупки стояла бы:** 7€  
 **Дата создания:** 18 дек. 2023 г.  
 **Жанр:** Шутер, Мультиплеер  
