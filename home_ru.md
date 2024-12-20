@@ -2,9 +2,9 @@
 ![Menu Wallpaper](https://github.com/milo-src/lyamde-works/blob/main/images/menu.png?raw=true)
 # Выберете проект или игру:
 ### Игры:
-![Logo Cyclic Parasite](https://github.com/milo-src/lyamde-works/blob/main/images/icons/cyclic_parasite_ico.png?raw=true)   [**Cyclic Parasite (Source)**](cyclic_parasite_ru)
+![Logo Cyclic Parasite](https://github.com/milo-src/lyamde-works/blob/main/images/icons/cyclic_parasite_ico.png?raw=true)   [**Cyclic Parasite**](cyclic_parasite_ru)
 
-![Logo Rusting Earth](https://github.com/milo-src/lyamde-works/blob/main/images/icons/rusting_earth_ico.png?raw=true)   [**Rusting Earth (Source)**](rusting_earth_ru)
+![Logo Rusting Earth](https://github.com/milo-src/lyamde-works/blob/main/images/icons/rusting_earth_ico.png?raw=true)   [**Rusting Earth**](rusting_earth_ru)
 
 ### Приложения:
 [**Пока здесь ничего нету**](prog1)
