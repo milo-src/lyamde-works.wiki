@@ -7,7 +7,7 @@
 ![Logo Rusting Earth](https://github.com/milo-src/lyamde-works/blob/main/images/icons/rusting_earth_ico.png?raw=true)   [**Rusting Earth**](rusting_earth_ru)
 
 ### Приложения:
-[**Пока здесь ничего нету**](prog1)
+*Пока здесь ничего нету*
 
 ### История подделок:
 ![Steam Orange Logo](https://github.com/milo-src/lyamde-works/blob/main/images/steam-orange/steam_orange_ico.png?raw=true)[**Steam Orange**](steam_orange_ru)
