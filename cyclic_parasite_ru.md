@@ -1,4 +1,4 @@
-# Cyclic Parasite
+# ![Logo Cyclic Parasite](https://github.com/milo-src/lyamde-works/blob/main/images/icons/cyclic_parasite_ico.png?raw=true)  Cyclic Parasite
 
 Cyclic Parasite (CP) — это модификация для Source 2013 SDK, которая сочетает в себе элементы кооперативного шутера и тактического хоррора. Игрокам предстоит оказаться в мире, где человечество сталкивается с угрозой неизвестного паразита, способного превращать заражённых в смертельно опасных существ.
 
