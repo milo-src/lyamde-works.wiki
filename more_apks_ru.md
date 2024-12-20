@@ -80,5 +80,5 @@
 Если у вас есть вопросы или вы хотите поделиться своим опытом, напишите мне:
 
 - Discord: xmodea
-- Email: mkdeosm@gmail.com
+- Email: lyamdeworks@gmail.com
 
