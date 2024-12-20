@@ -2,7 +2,7 @@
 ![Menu Wallpaper](https://github.com/milo-src/lyamde-works/blob/main/images/menu.png?raw=true)
 # Выберете проект или игру:
 ### Игры:
-[**Пока здесь ничего нету**](game1)
+![Logo Cyclic Parasite](https://github.com/milo-src/lyamde-works/blob/main/images/icons/cyclic_parasite_ico.png?raw=true)[**Cyclic Parasite**](cyclic_parasite_ru)
 
 ### Приложения:
 [**Пока здесь ничего нету**](prog1)
