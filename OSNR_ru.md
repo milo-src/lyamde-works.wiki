@@ -1,4 +1,4 @@
-### **Документ OSNR**
+### **Документ OSNR** ![Logo OSNR](https://github.com/milo-src/lyamde-works/blob/main/images/docs/OSNR.png?raw=true)   
 **Кодекс безопасности организации**
 **Организация по изучению природы реликтов (OSNR)**
 
