@@ -1,6 +1,10 @@
 # Lyamde Works
 ![Menu Wallpaper](https://github.com/milo-src/lyamde-works/blob/main/images/menu.png?raw=true)
 # Выберете проект или игру:
+
+### Потеряные документы и записи других миров:
+![Logo Org1]()   [**Org**](org)
+
 ### Игры:
 ![Logo Cyclic Parasite](https://github.com/milo-src/lyamde-works/blob/main/images/icons/cyclic_parasite_ico.png?raw=true)   [**Cyclic Parasite**](cyclic_parasite_ru)
 
