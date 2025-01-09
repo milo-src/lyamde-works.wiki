@@ -3,7 +3,7 @@
 # Выберете проект или игру:
 
 ### Потеряные документы и записи других миров:
-![Logo Org1]()   [**Org**](org)
+![Logo Org1](https://github.com/milo-src/lyamde-works/blob/main/images/docs/OSNR.png?raw=true)   [**Org**](org)
 
 ### Игры:
 ![Logo Cyclic Parasite](https://github.com/milo-src/lyamde-works/blob/main/images/icons/cyclic_parasite_ico.png?raw=true)   [**Cyclic Parasite**](cyclic_parasite_ru)
