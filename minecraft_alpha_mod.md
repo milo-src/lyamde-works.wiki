@@ -1,1 +1,1 @@
-S
+Shttps://github.com/milo-src/lyamde-works/blob/main/images/wallpaper.png?raw=true
