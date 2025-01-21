@@ -1,9 +1,9 @@
 # Lyamde Works - Minecraft Alpha Server.
 ![Minecraft Alpha Wallpaper](https://github.com/milo-src/lyamde-works/blob/main/images/wallpaper.png?raw=true)
 
-`Версия игры: 1.6.4`
-ip:
-`lyamde-squad.com:22202`
+Версия игры: `1.6.4`
+
+ip: `lyamde-squad.com:22202`
 
 ### Ссылки на скачивание:
 - [Скачать AlphaPack.zip (Текстурпак)](https://github.com/milo-src/lyamde-works/releases/download/alphamcsv/AlphaPack.zip)
